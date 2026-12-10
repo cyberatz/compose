@@ -33,7 +33,7 @@ services:
     container_name: gitops-falcon-mcp
     restart: always
     ports:
-      - "8000:8000"
+      - "8800:8000"
     environment:
       - FALCON_CLIENT_ID=${FALCON_CLIENT_ID}
       - FALCON_CLIENT_SECRET=${FALCON_CLIENT_SECRET}
