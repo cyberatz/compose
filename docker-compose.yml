@@ -30,7 +30,7 @@ services:
 
   falcon-mcp-server:
     image: quay.io/crowdstrike/falcon-mcp:latest
-    container-name: gitops-falcon-mcp
+    container-name: gitops-falcon-mcp-server
     restart: always
     ports:
       - "8000:8000"
