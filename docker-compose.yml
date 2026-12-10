@@ -131,7 +131,7 @@ services:
   
   watchtower:
     container_name: gitops-watchtower
-    image: containrrr/watchtower:latest
+    image: nickfedor/watchtower:latest
     mem_limit: 256m
     environment:
       - WATCHTOWER_POLL_INTERVAL=3600
