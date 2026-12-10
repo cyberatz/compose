@@ -28,7 +28,7 @@ services:
       - /etc/localtime:/etc/localtime:ro
       #- /dev/hci0
 
-  falcon-mcp:
+  falcon-mcp-server:
     image: quay.io/crowdstrike/falcon-mcp:latest
     container-name: gitops-falcon-mcp
     restart: always
